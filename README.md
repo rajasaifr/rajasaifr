@@ -43,7 +43,7 @@ My work focuses on understanding how intelligent systems reason, learn, and coll
 | [Hybrid Hierarchical 1D-CNN-BiLSTM for Extractive Summarization of Biomedical and Clinical Text](https://arxiv.org/abs/2609.13481) | FIT 2026 · Accepted |
 | Do LMs Feel the Sentiment? Emotion Vectors | ExplAI 2026 · Accepted |
 | Before Words: Path Signatures for Pre-Generation Error Prediction in LMs | Under Review |
-| Disentangling Gene-Network and Operator Effects in Zero-Shot Perturbation Prediction | Under Review |
+|SwarmFL: An Empirical Study of Cost-Aware Specialist Collaboration with Flower | ICCII · Accepted |
 
 ---
 
@@ -88,10 +88,8 @@ Parameter-efficient fine-tuning of language models for mathematical reasoning.
 
 ## Academic Experience
 
-- **Research Assistant** — GAIT Lab, 2026
+- **Research Assistant** — GAIT Lab, NLP Lab, 2026
 - **Lab Demonstrator** — Data Structures, FAST NUCES
-- **Dean's List** — 5 of 6 completed semesters
-
 ---
 
 <p align="center">
